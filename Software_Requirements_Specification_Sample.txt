@@ -1,0 +1,1 @@
+Generate Python Code for creating all possible combinations in list of elements.

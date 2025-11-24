@@ -1,0 +1,1 @@
+Organize the logic in classes, variables and functions as per coding standards.
